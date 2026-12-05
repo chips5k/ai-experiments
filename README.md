@@ -4,12 +4,6 @@ A collection of experiments across machine learning, neural networks, genetic al
 
 ## Projects
 
-### [Stick Walker Simulation](simulations/stick-walker)
-2D physics simulation where a bipedal ragdoll figure evolves locomotion using genetic algorithms and joint actuators.
-
-### [Neural Network Carl](simulations/nn-carl)
-Autonomous 2D simulation navigating a track using raycast distance sensors and Carl (the feedforward neural network) evolved across generations.
-
 ### [Go LLM CLI](go-llm-cli)
 Go command-line tool for interacting with local LLMs, streaming completions, and evaluating structured responses.
 
@@ -21,3 +15,6 @@ Python walkthrough constructing an autoregressive language model from first prin
 
 ### [Godot NPC Agent](godot-npc-agent)
 Godot 4 prototype connecting game world entities to local LLMs for emergent NPC interactions, spatial awareness, and dialogue generation.
+
+### [Neural Network Carl](simulations/nn-carl)
+Autonomous 2D simulation navigating a track using raycast distance sensors and Carl (the feedforward neural network) evolved across generations.
